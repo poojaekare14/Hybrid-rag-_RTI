@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Environment files
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Qdrant database
+RTI_qdrant_hybrid/.lock
+RTI_qdrant_hybrid/collection/*/0/
+
+# Other temporary files
+*.log
+.DS_Store

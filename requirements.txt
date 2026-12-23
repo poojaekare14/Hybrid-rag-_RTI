@@ -1,0 +1,10 @@
+streamlit
+pypdf
+langchain
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+qdrant-client
+langchain-qdrant
+langchain-google-genai
+fastembed
